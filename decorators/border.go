@@ -19,7 +19,7 @@ func (b *Border) Apply(img image.Image, size int) image.Image {
 	newimg := img.(*image.RGBA)
 	// TODO base the 96 on the image bounds
 	for i := 0; i < b.width; i++ {
-		rect(i, i, size-i, size-i, newimg, b.colour)
+		Rect(i, i, size-i, size-i, newimg, b.colour)
 	}
 	return newimg
 }
@@ -38,7 +38,7 @@ func vLine(x, y1, y2 int, img *image.RGBA, colour color.Color) {
 	}
 }
 
-func rect(x1, y1, x2, y2 int, img *image.RGBA, colour color.Color) {
+func Rect(x1, y1, x2, y2 int, img *image.RGBA, colour color.Color) {
 	hLine(x1, y1, x2, img, colour)
 	hLine(x1, y2, x2, img, colour)
 	vLine(x1, y1, y2, img, colour)

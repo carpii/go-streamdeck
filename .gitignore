@@ -1,2 +1,4 @@
 vscode-workspace.code-workspace
 .vscode/launch.json
+@eaDir/
+examples/multiline/multiline
